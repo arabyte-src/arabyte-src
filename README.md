@@ -8,10 +8,10 @@
 
 <br>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-373E47?style=for-the-badge&logo=googlechrome&logoColor=F5C2E7)](https://arabyte-src.github.io/))
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-373E47?style=for-the-badge)](https://www.linkedin.com/in/YOUR-USERNAME/)
-[![Email](https://img.shields.io/badge/Email-373E47?style=for-the-badge&logo=gmail&logoColor=F5C2E7)](mailto:YOUR_EMAIL)
-[![Facebook](https://img.shields.io/badge/Facebook-373E47?style=for-the-badge&logo=facebook&logoColor=F5C2E7)](https://www.facebook.com/YOUR-USERNAME)
+[![Portfolio](https://img.shields.io/badge/Portfolio-373E47?style=for-the-badge&logo=googlechrome&logoColor=F5C2E7)](https://arabyte-src.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-373E47?style=for-the-badge)](https://www.linkedin.com/in/arabella-bayta)
+[![Email](https://img.shields.io/badge/Email-373E47?style=for-the-badge&logo=gmail&logoColor=F5C2E7)](mailto:arabytesrc@gmail.com)
+[![CV](https://img.shields.io/badge/CV%20%2F%20Resume-373E47?style=for-the-badge&logo=readdotcv&logoColor=F5C2E7)](./assets/CV.pdf)
 
 </div>
 
